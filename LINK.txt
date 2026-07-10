@@ -1,0 +1,5 @@
+Bistro Luce & Brigita — v3 (film-strip / storyboard site)
+
+Live: https://artme-nx.github.io/bistro-luce-brigita-v3/
+Repo: https://github.com/artme-nx/bistro-luce-brigita-v3
+Date: 2026-07-10
