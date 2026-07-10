@@ -1,0 +1,78 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-cream-100: #FAF4E6;
+  --primitive-color-cream-200: #F2E7CD;
+  --primitive-color-cream-300: #E7D6AC;
+  --primitive-color-espresso-500: #6E5138;
+  --primitive-color-espresso-700: #493220;
+  --primitive-color-espresso-900: #281D12;
+  --primitive-color-espresso-950: #1B140C;
+  --primitive-color-terracotta-300: #E0916A;
+  --primitive-color-terracotta-500: #C1522A;
+  --primitive-color-terracotta-700: #8F3818;
+  --primitive-color-amber-300: #F5CE85;
+  --primitive-color-amber-500: #E4A03B;
+  --primitive-color-amber-700: #B5761C;
+  --primitive-color-adriatic-300: #6FA0AC;
+  --primitive-color-adriatic-500: #2C6472;
+  --primitive-color-adriatic-700: #173F49;
+  --primitive-color-adriatic-900: #0F2830;
+  --primitive-font-display: var(--font-fraunces), 'Fraunces', Georgia, serif;
+  --primitive-font-body: var(--font-work-sans), 'Work Sans', system-ui, sans-serif;
+  --primitive-font-label: var(--font-space-mono), 'Space Mono', monospace;
+  --primitive-motion-duration-micro: 180ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-reveal: 0.9s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.22em;
+  --primitive-radius-frame: 1.75rem;
+  --primitive-radius-sm: 0.5rem;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #FAF4E6;
+  --foreground: #1B140C;
+  --card: #F2E7CD;
+  --card-foreground: #1B140C;
+  --muted-foreground: #6E5138;
+  --border: #281D12;
+  --ring: #C1522A;
+  --radius: 1.75rem;
+  --reel-stock: #1B140C;
+  --reel-hole: #FAF4E6;
+  --accent-morning: #E4A03B;
+  --accent-morning-dim: #F5CE85;
+  --accent-lunch: #C1522A;
+  --accent-lunch-dim: #E0916A;
+  --accent-evening: #2C6472;
+  --accent-evening-dim: #6FA0AC;
+  --type-display: var(--font-fraunces), 'Fraunces', Georgia, serif;
+  --type-body: var(--font-work-sans), 'Work Sans', system-ui, sans-serif;
+  --type-label: var(--font-space-mono), 'Space Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-cine: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-micro: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 0.9s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.22em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --frame-border-width: 3px;
+  --frame-radius: 1.75rem;
+  --frame-sprocket-size: 0.85rem;
+  --frame-sprocket-gap: 1.6rem;
+  --frame-label-size: 0.72rem;
+  --hero-title-size: clamp(2.75rem, 8vw, 6.5rem);
+  --hero-title-leading: 0.98;
+  --badge-bg: #1B140C;
+  --badge-fg: #FAF4E6;
+}
