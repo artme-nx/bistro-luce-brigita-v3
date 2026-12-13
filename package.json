@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "tokens": "node ../.claude/skills/design-system/scripts/generate-tokens.cjs --config design/tokens.json -o app/tokens.css",
+    "tokens": "node ../../.claude/skills/design-system/scripts/generate-tokens.cjs --config design/tokens.json -o app/tokens.css",
     "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
